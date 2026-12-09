@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chirag Bansal · Strategy &amp; Business Development Director, Product Builder</title>
+<meta name="description" content="Chirag Bansal builds products, software and businesses and sees them through: an automated futures trading system, a point-of-sale platform and a flagship retail build, backed by 12+ years of growing revenue and leading teams.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07090b">
+<link rel="canonical" href="https://chiragbansal.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiragbansal.com/">
+<meta property="og:title" content="Chirag Bansal · Strategy &amp; Business Development Director, Product Builder">
+<meta property="og:description" content="Builder and operator: software, physical builds and business growth, with the numbers to show for it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2307090b'/%3E%3Cpath d='M10 46 L24 36 L34 40 L54 16' fill='none' stroke='%232fc4a2' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #07090b;
+    --panel: #0d1114;
+    --panel-2: #11171b;
+    --line: #1c242a;
+    --line-strong: #2a353d;
+    --text: #e8edf0;
+    --muted: #93a1ab;
+    --faint: #64727c;
+    --accent: #2fc4a2;
+    --accent-dim: #1b8f77;
+    --accent-wash: rgba(47, 196, 162, 0.09);
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+    --wrap: 1080px;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  a:focus-visible, .btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  h1, h2, h3, p { margin: 0; }
+
+  .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 28px; }
+
+  .skip {
+    position: absolute; left: -9999px; top: 0;
+    background: var(--accent); color: #04110d; padding: 10px 16px; font-weight: 600;
+  }
+  .skip:focus { left: 12px; top: 12px; z-index: 100; }
+
+  /* Header */
+  .top {
+    position: sticky; top: 0; z-index: 20;
+    background: rgba(7, 9, 11, 0.86);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .mark {
+    font-family: var(--mono); font-size: 14px; letter-spacing: 0.08em;
+    text-decoration: none; color: var(--text);
+  }
+  .mark span { color: var(--accent); }
+  .nav { display: flex; gap: 26px; }
+  .nav a {
+    font-size: 14px; color: var(--muted); text-decoration: none;
+    transition: color 0.15s ease;
+  }
+  .nav a:hover { color: var(--text); }
+
+  /* Hero */
+  .hero {
+    position: relative; overflow: hidden;
+    padding: 112px 0 96px;
+    border-bottom: 1px solid var(--line);
+    background:
+      radial-gradient(1000px 520px at 85% 0%, rgba(47, 196, 162, 0.14), transparent 70%),
+      linear-gradient(180deg, rgba(47, 196, 162, 0.05), transparent 60%),
+      var(--bg);
+  }
+  .eyebrow {
+    font-family: var(--mono); font-size: 13px; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--accent);
+  }
+  .hero h1 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(46px, 8.4vw, 104px);
+    line-height: 1.0; letter-spacing: -0.02em;
+    margin: 18px 0 26px;
+  }
+  .lede { max-width: 660px; font-size: clamp(18px, 2.1vw, 21px); color: var(--muted); }
+  .hero-skills { margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--line); display: grid; gap: 18px; scroll-margin-top: 90px; }
+  .hs { display: grid; grid-template-columns: 170px 1fr; gap: 8px 20px; align-items: baseline; }
+  .hs h2 { margin: 0; font-family: var(--mono); font-size: 12px; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+  .hs .tags { margin: 0; padding: 0; list-style: none; }
+  @media (max-width: 620px) { .hs { grid-template-columns: 1fr; } }
+  .lede strong { color: var(--text); font-weight: 500; }
+  .stats.proof { margin-top: 52px; background: rgba(13, 20, 24, 0.6); }
+  .cols.two { grid-template-columns: repeat(2, 1fr); }
+  .card.proj .bullets { margin: 4px 0 0; }
+  .card.proj .bullets li { font-size: 15.5px; }
+  #strengths .hero-skills { margin-top: 36px; }
+  @media (max-width: 860px) { .cols.two { grid-template-columns: 1fr; } }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 38px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 20px; border-radius: 6px;
+    font-size: 15px; font-weight: 600; text-decoration: none;
+    border: 1px solid var(--line-strong); color: var(--text);
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  .btn:hover { border-color: var(--accent); background: var(--accent-wash); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #04110d; }
+  .btn.primary:hover { background: #45d6b5; border-color: #45d6b5; }
+  .meta {
+    display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 44px;
+    font-family: var(--mono); font-size: 13px; color: var(--faint);
+  }
+
+  /* Sections */
+  section { padding: 92px 0; border-bottom: 1px solid var(--line); }
+  .head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 40px; }
+  .num { font-family: var(--mono); font-size: 13px; color: var(--accent); }
+  h2 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(30px, 4vw, 42px); line-height: 1.1; letter-spacing: -0.01em;
+  }
+  .intro { max-width: 720px; color: var(--muted); margin-bottom: 40px; }
+
+  /* Stats */
+  .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+    background: var(--panel);
+  }
+  .stat { padding: 26px 24px 24px; border-right: 1px solid var(--line); }
+  .stat:last-child { border-right: 0; }
+  .stat dt { font-size: 13px; color: var(--muted); letter-spacing: 0.02em; }
+  .stat dd { margin: 10px 0 0; }
+  .stat .big {
+    display: block; font-family: var(--mono); font-variant-numeric: tabular-nums;
+    font-size: clamp(24px, 2.9vw, 34px); line-height: 1.1; letter-spacing: -0.02em;
+    color: var(--text);
+  }
+  .stat .big.up { color: var(--accent); }
+  .stat .sub {
+    display: block; margin-top: 8px;
+    font-family: var(--mono); font-size: 13px; color: var(--faint);
+  }
+  dl { margin: 0; }
+
+  figure { margin: 28px 0 0; }
+  .chart {
+    border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #000;
+  }
+  .eq { border: 1px solid var(--line); border-radius: 10px; background: var(--panel); padding: 20px 20px 12px; }
+  .eq-top { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-end; justify-content: space-between; }
+  .eq-read .lab { font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--faint); }
+  .eq-read .val { font-family: var(--mono); font-size: clamp(28px, 4.4vw, 40px); line-height: 1.15; color: var(--text); font-variant-numeric: tabular-nums; }
+  .eq-side { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; }
+  .eq-legend { display: flex; gap: 18px; font-size: 13.5px; color: var(--muted); }
+  .eq-legend span::before { content: ""; display: inline-block; width: 16px; margin-right: 8px; vertical-align: 4px; border-top: 2px solid var(--accent); }
+  .eq-legend .bh::before { border-top: 2px dashed #8b98a3; }
+  .eq-replay {
+    font: inherit; font-size: 13.5px; color: var(--text); background: transparent; cursor: pointer;
+    border: 1px solid var(--line-strong); border-radius: 6px; padding: 7px 14px;
+  }
+  .eq-replay:hover { border-color: var(--accent-dim); }
+  .eq-plot { position: relative; margin-top: 14px; touch-action: pan-y; }
+  .eq-plot svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .eq-plot svg:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+  .eq-grid { stroke: var(--line); stroke-width: 1; }
+  .eq-zero { stroke: var(--line-strong); stroke-width: 1; }
+  .eq-axis { font-family: var(--mono); font-size: 11px; fill: var(--faint); }
+  .eq-line { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .eq-bh { fill: none; stroke: #8b98a3; stroke-width: 1.5; stroke-dasharray: 3 4; stroke-linejoin: round; }
+  .eq-cross { stroke: var(--muted); stroke-width: 1; }
+  .eq-dot { fill: var(--accent); stroke: var(--panel); stroke-width: 2; }
+  .eq-dot.bh { fill: #8b98a3; }
+  .eq-tip {
+    position: absolute; top: 0; left: 0; pointer-events: none; white-space: nowrap;
+    background: var(--panel-2); border: 1px solid var(--line-strong); border-radius: 8px;
+    padding: 9px 12px; font-size: 13px; color: var(--muted); opacity: 0; transition: opacity .12s;
+  }
+  .eq-tip.on { opacity: 1; }
+  .eq-tip b { display: block; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+  .eq-tip i { font-style: normal; font-family: var(--mono); color: var(--text); float: right; margin-left: 18px; font-variant-numeric: tabular-nums; }
+  .eq-tip div::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); margin-right: 7px; }
+  .eq-tip div.bh::before { background: #8b98a3; }
+  figcaption a { color: var(--muted); }
+  figcaption { margin-top: 14px; font-size: 14px; color: var(--faint); }
+  .note {
+    margin-top: 28px; padding: 18px 20px;
+    border-left: 2px solid var(--accent-dim); background: var(--panel);
+    font-size: 14.5px; color: var(--muted); border-radius: 0 8px 8px 0;
+  }
+  .note strong { color: var(--text); font-weight: 600; }
+
+  /* Experience */
+  .role {
+    display: grid; grid-template-columns: 220px 1fr; gap: 28px;
+    padding: 34px 0; border-top: 1px solid var(--line);
+  }
+  .role:first-of-type { border-top: 0; padding-top: 0; }
+  .when { font-family: var(--mono); font-size: 13px; color: var(--faint); padding-top: 5px; }
+  .when span { display: block; margin-top: 6px; }
+  .role h3 { font-size: 20px; font-weight: 600; line-height: 1.3; }
+  .org { color: var(--accent); font-size: 16px; margin-top: 3px; }
+  .about-org { color: var(--faint); font-size: 15px; font-style: italic; margin-top: 8px; }
+  .bullets { margin-top: 16px; }
+  .bullets li {
+    position: relative; padding-left: 20px; margin-top: 10px; color: var(--muted);
+  }
+  .bullets li::before {
+    content: ""; position: absolute; left: 0; top: 0.72em;
+    width: 8px; height: 1px; background: var(--accent-dim);
+  }
+  .bullets b { color: var(--text); font-weight: 600; }
+  .role p.one { margin-top: 10px; color: var(--muted); }
+
+  /* Skills */
+  .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    padding: 26px 24px;
+  }
+  .card h3 {
+    font-family: var(--mono); font-size: 13px; font-weight: 500;
+    letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent);
+    margin-bottom: 16px;
+  }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tags li {
+    font-size: 14px; color: var(--text);
+    padding: 5px 11px; border: 1px solid var(--line-strong); border-radius: 999px;
+    background: var(--panel-2);
+  }
+  .proj { display: flex; flex-direction: column; }
+  .proj .status {
+    font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 14px;
+  }
+  .proj .status::before {
+    content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+    background: var(--accent); margin-right: 9px; vertical-align: 1px;
+  }
+  .card.proj h3 {
+    font-family: var(--serif); font-size: 24px; font-weight: 500; line-height: 1.2;
+    letter-spacing: -0.005em; text-transform: none; color: var(--text); margin-bottom: 12px;
+  }
+  .proj p { color: var(--muted); font-size: 15.5px; }
+  .proj .where {
+    margin-top: auto; padding-top: 20px;
+    font-family: var(--mono); font-size: 13px; color: var(--faint);
+  }
+  .langs { margin-top: 22px; font-size: 15px; color: var(--muted); }
+  .langs b { color: var(--text); font-weight: 600; }
+
+  /* Education */
+  .edu { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .edu .card h3 { font-family: var(--sans); font-size: 19px; letter-spacing: 0; text-transform: none; color: var(--text); font-weight: 600; margin-bottom: 6px; }
+  .edu .card p { color: var(--muted); }
+  .edu .card .yr { font-family: var(--mono); font-size: 13px; color: var(--faint); margin-top: 12px; }
+
+  /* Contact */
+  .contact { border-bottom: 0; }
+  .contact h2 { font-size: clamp(34px, 5.4vw, 60px); max-width: 780px; }
+  .contact p { color: var(--muted); max-width: 600px; margin-top: 20px; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; }
+  footer .wrap {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    font-size: 13px; color: var(--faint);
+  }
+
+  @media (max-width: 860px) {
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .stat:nth-child(2) { border-right: 0; }
+    .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    .cols { grid-template-columns: 1fr; }
+    .role { grid-template-columns: 1fr; gap: 10px; }
+    .when span { display: inline; margin: 0 0 0 10px; }
+  }
+  @media (max-width: 620px) {
+    body { font-size: 16px; }
+    .wrap { padding: 0 20px; }
+    .nav { gap: 16px; }
+    .nav a.opt { display: none; }
+    .hero { padding: 72px 0 64px; }
+    section { padding: 64px 0; }
+    .edu { grid-template-columns: 1fr; }
+    .stat { padding: 20px 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Chirag Bansal","url":"https://chiragbansal.com/",
+"jobTitle":"Director, Strategy & Business Development",
+"worksFor":{"@type":"Organization","name":"Megha International LLC"},
+"address":{"@type":"PostalAddress","addressLocality":"Dayton","addressRegion":"NJ","addressCountry":"US"},
+"alumniOf":[{"@type":"CollegeOrUniversity","name":"Rutgers Business School"},{"@type":"CollegeOrUniversity","name":"Rutgers University"}],
+"knowsLanguage":["English","Hindi","Spanish"],
+"knowsAbout":["Business development","Strategy","Product development","P&L management","Systematic trading","Python","Risk management","Contract negotiation","Market research"],
+"sameAs":["https://www.linkedin.com/in/chiragcb"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Chirag Bansal, back to top">CB<span>/</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a class="opt" href="#strengths">Impact</a>
+      <a href="#projects">Projects</a>
+      <a class="opt" href="#performance">Results</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow">Director, Strategy &amp; Business Development · Product builder · Dayton, NJ</p>
+      <h1>Chirag Bansal</h1>
+      <p class="lede">
+        I take things from <strong>first idea to working business</strong>: I build the product,
+        launch it and grow the revenue. Right now that means an automated trading system, a point-of-sale platform
+        and a flagship retail build, on top of <strong>12+ years growing revenue and leading teams</strong>.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="https://www.linkedin.com/in/chiragcb" rel="noopener">Connect on LinkedIn</a>
+        <a class="btn" href="#projects">See what I'm building</a>
+      </div>
+      <dl class="stats proof" aria-label="Track record">
+        <div class="stat">
+          <dt>Retail sales growth</dt>
+          <dd><span class="big up">500%</span><span class="sub">after taking over operations</span></dd>
+        </div>
+        <div class="stat">
+          <dt>New SaaS business</dt>
+          <dd><span class="big">$2M</span><span class="sub">from a sales playbook I built</span></dd>
+        </div>
+        <div class="stat">
+          <dt>Clients acquired</dt>
+          <dd><span class="big">1,200+</span><span class="sub">new retail clients</span></dd>
+        </div>
+        <div class="stat">
+          <dt>Team led</dt>
+          <dd><span class="big">25</span><span class="sub">people, fully remote</span></dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+
+  <section id="strengths" aria-labelledby="h-strengths">
+    <div class="wrap">
+      <div class="head">
+        <span class="num">01</span>
+        <h2 id="h-strengths">What changed because I was there</h2>
+      </div>
+      <p class="intro">Four results, each with its scope and the skill behind it.</p>
+      <div class="cols two">
+        <article class="card proj">
+          <p class="status">Growth · Operations</p>
+          <h3>Retail sales up 500%</h3>
+          <ul class="bullets">
+            <li>Took over operations of a retail unit at Megha International, a family-owned cigar retail and lounge group.</li>
+            <li>Acquired <b>1,200+</b> new clients and used customer surveys to tune inventory and shelf turnover.</li>
+          </ul>
+        </article>
+        <article class="card proj">
+          <p class="status">Sales · Team leadership</p>
+          <h3>$2M in new SaaS business</h3>
+          <ul class="bullets">
+            <li>Built the sales playbook at Beyond Menu that generated it.</li>
+            <li>Managed a fully remote team of <b>25</b>.</li>
+          </ul>
+        </article>
+        <article class="card proj">
+          <p class="status">Software · Follow-through</p>
+          <h3>A trading system, from idea to live testing</h3>
+          <ul class="bullets">
+            <li>Designed the strategy, then built the execution software and risk controls around it.</li>
+            <li>Iterated to version 71.92 and moved it from backtest into live testing in September 2026.</li>
+            <li>Explain it in public as a guest lecturer and live seminar host.</li>
+          </ul>
+        </article>
+        <article class="card proj">
+          <p class="status">Physical build · Negotiation · In progress</p>
+          <h3>A flagship location, from licence to build</h3>
+          <ul class="bullets">
+            <li>Leading the group's third and flagship lounge in North Brunswick, NJ.</li>
+            <li>Working indoor-smoking licensing through municipal government departments.</li>
+            <li>Building the point-of-sale platform that ties stores, inventory and e-commerce together.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="hero-skills" id="skills" aria-label="Toolkit">
+        <div class="hs">
+          <h2>Markets &amp; trading</h2>
+          <ul class="tags">
+            <li>Systematic strategy development</li>
+            <li>Futures &amp; options (NQ/MNQ)</li>
+            <li>Liquidity analysis (ICT)</li>
+            <li>Backtesting</li>
+            <li>Risk &amp; drawdown control</li>
+          </ul>
+        </div>
+        <div class="hs">
+          <h2>Technical</h2>
+          <ul class="tags">
+            <li>Python</li>
+            <li>Pine Script (TradingView)</li>
+            <li>AI/ML for trading</li>
+            <li>Econometrics &amp; data analysis</li>
+            <li>Broker API integration</li>
+          </ul>
+        </div>
+        <div class="hs">
+          <h2>Strategy &amp; business</h2>
+          <ul class="tags">
+            <li>P&amp;L management</li>
+            <li>Business development</li>
+            <li>Market research</li>
+            <li>Product development</li>
+            <li>Contract negotiation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="h-projects">
+    <div class="wrap">
+      <div class="head">
+        <span class="num">02</span>
+        <h2 id="h-projects">Building now</h2>
+      </div>
+      <div class="cols">
+        <article class="card proj">
+          <p class="status">In live testing</p>
+          <h3>Special Sauce Auto Trader</h3>
+          <p>Software that trades NQ and MNQ futures on its own: strategy, execution through broker APIs, and risk controls (per-trade stops, drawdown throttles, position caps). <a href="#performance">See results</a>.</p>
+          <p class="where">New York, NY · Remote</p>
+        </article>
+        <article class="card proj">
+          <p class="status">In development</p>
+          <h3>Flagship cigar lounge</h3>
+          <p>The third location and flagship for Megha International, the family's premium cigar retail and lounge group. Leading the new build, including indoor-smoking licensing with municipal government departments.</p>
+          <p class="where">North Brunswick, NJ</p>
+        </article>
+        <article class="card proj">
+          <p class="status">In development</p>
+          <h3>Point-of-sale platform</h3>
+          <p>A homegrown point-of-sale system with integrated inventory and e-commerce, built to unify the in-store and online experience across locations.</p>
+          <p class="where">Megha International</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="performance" aria-labelledby="h-performance">
+    <div class="wrap">
+      <div class="head">
+        <span class="num">03</span>
+        <h2 id="h-performance">Results: the trading system</h2>
+      </div>
+      <p class="intro">
+        One build, measured end to end. Special Sauce, version 71.92: backtest on a $25,000 account from January 1 to
+        December 8, 2026, across 796 trades.
+      </p>
+
+      <dl class="stats">
+        <div class="stat">
+          <dt>Total P&amp;L</dt>
+          <dd><span class="big up">+$732,775</span><span class="sub">+2,931.10% on $25K</span></dd>
+        </div>
+        <div class="stat">
+          <dt>Max drawdown</dt>
+          <dd><span class="big">$7,350</span><span class="sub">13.16%</span></dd>
+        </div>
+        <div class="stat">
+          <dt>Profitable trades</dt>
+          <dd><span class="big">66.71%</span><span class="sub">531 of 796</span></dd>
+        </div>
+        <div class="stat">
+          <dt>Profit factor</dt>
+          <dd><span class="big">4.41</span><span class="sub">gross profit ÷ gross loss</span></dd>
+        </div>
+      </dl>
+
+      <figure>
+        <div class="eq" id="eq" hidden>
+          <div class="eq-top">
+            <div class="eq-read">
+              <div class="lab" id="eq-lab">Cumulative P&amp;L · Dec 8, 2026</div>
+              <div class="val" id="eq-val">+$732,775</div>
+            </div>
+            <div class="eq-side">
+              <div class="eq-legend"><span>Special Sauce</span><span class="bh">Buy and hold</span></div>
+              <button type="button" class="eq-replay" id="eq-replay">Replay</button>
+            </div>
+          </div>
+          <div class="eq-plot" id="eq-plot">
+            <svg id="eq-svg" viewBox="0 0 1000 440" preserveAspectRatio="xMinYMin meet" role="img" tabindex="0"
+                 aria-label="Cumulative P&amp;L for Special Sauce v71.92, January 1 to December 8, 2026. The strategy climbs to +$732,775 while buy and hold over the same window ends at +$21,740. Use left and right arrow keys to read values."></svg>
+            <div class="eq-tip" id="eq-tip" aria-hidden="true"></div>
+          </div>
+        </div>
+        <noscript>
+          <div class="chart">
+            <img src="assets/special-sauce-backtest-2026.webp" width="2000" height="1030"
+                 alt="Equity curve for Special Sauce v71.92 from January to December 2026: cumulative P&amp;L climbs to $732,775, while buy and hold over the same window ends at $21,740.">
+          </div>
+        </noscript>
+        <figcaption>
+          Backtested cumulative P&amp;L against buy and hold (+$21,740) over the same window. Hover, drag or use arrow keys to read any point.
+          Curve traced from the TradingView Strategy Tester chart, so mid-year values are approximate to about $2,000; totals are exact.
+          <a href="assets/special-sauce-backtest-2026.webp">Original screenshot</a>.
+        </figcaption>
+      </figure>
+
+      <p class="note">
+        <strong>How to read these numbers.</strong> They are backtested results, not live account
+        returns. The strategy has been in live testing since September 2026. Backtested performance
+        is hypothetical and does not guarantee future results.
+      </p>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="h-experience">
+    <div class="wrap">
+      <div class="head">
+        <span class="num">04</span>
+        <h2 id="h-experience">Experience</h2>
+      </div>
+
+      <article class="role">
+        <div class="when">Jan 2025 – Present<span>New York, NY · Remote</span></div>
+        <div>
+          <h3>Systematic Trading Developer</h3>
+          <p class="org">Special Sauce Auto Trader</p>
+          <ul class="bullets">
+            <li>Designed and backtested the Special Sauce strategy family, now at version 71.92 (<a href="#performance">results</a>).</li>
+            <li>Built the execution software with replay-fenced signal integrity and model interlocks to prevent erroneous fills.</li>
+            <li>Taught as a guest lecturer on trading futures and options using ICT liquidity concepts and proprietary analytics, sustaining a <b>win rate above 65%</b> across all published trades.</li>
+            <li>Led live-trading seminars on Discord, demonstrating real-time execution and risk management for a retail trading community.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">Jun 2016 – Present<span>Princeton, NJ</span></div>
+        <div>
+          <h3>Director, Strategy &amp; Business Development</h3>
+          <p class="org">Megha International LLC</p>
+          <p class="about-org">Family-owned premium cigar retail and lounge group with two locations.</p>
+          <ul class="bullets">
+            <li>Grew retail business unit sales <b>500%</b> and acquired <b>1,200+ new clients</b> after taking over operations.</li>
+            <li>Created surveys to streamline inventory and optimize product shelf turnover. Sourced products globally.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">May 2014 – Aug 2016</div>
+        <div>
+          <h3>Business Development Manager</h3>
+          <p class="org">Beyond Menu</p>
+          <p class="one">Built a SaaS sales playbook that generated $2M in new business. Managed a remote team of 25.</p>
+        </div>
+      </article>
+
+      <article class="role">
+        <div class="when">May 2012 – Apr 2013</div>
+        <div>
+          <h3>Project Manager</h3>
+          <p class="org">Bristol-Myers Squibb</p>
+          <p class="one">Created a strategy compendium for 40 drug-development projects across 6 therapeutic areas.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+  <section id="education" aria-labelledby="h-education">
+    <div class="wrap">
+      <div class="head">
+        <span class="num">05</span>
+        <h2 id="h-education">Education</h2>
+      </div>
+      <div class="edu">
+        <div class="card">
+          <h3>M.S., Neuroeconomics</h3>
+          <p>Rutgers Business School</p>
+          <p class="yr">2015</p>
+        </div>
+        <div class="card">
+          <h3>B.A.Sc., Economics</h3>
+          <p>Rutgers University · ODE Economic Honor Society</p>
+          <p class="yr">2013</p>
+        </div>
+      </div>
+      <p class="langs"><b>Languages:</b> English (native), Hindi (full professional), Spanish (working).</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="h-contact">
+    <div class="wrap">
+      <div class="head">
+        <span class="num">06</span>
+        <span class="eyebrow">Contact</span>
+      </div>
+      <h2 id="h-contact">Open to conversations about strategy, product and business-building roles.</h2>
+      <p>LinkedIn is the best way to reach me. Resume available on request.</p>
+      <div class="links">
+        <a class="btn primary" href="https://www.linkedin.com/in/chiragcb" rel="noopener">linkedin.com/in/chiragcb</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Chirag Bansal</span>
+    <span>Nothing on this page is investment advice.</span>
+  </div>
+</footer>
+<script>
+(function () {
+  var D = {"t":[0.0,1.5,2.9,4.4,5.9,7.3,8.8,10.3,11.7,13.2,14.7,16.1,17.6,19.1,20.5,22.0,23.5,24.9,26.4,27.9,29.3,30.8,32.0,33.2,34.4,35.5,36.7,37.9,39.0,40.2,41.4,42.5,43.7,44.9,46.0,47.2,48.4,49.5,50.7,51.9,53.1,54.2,55.4,56.6,57.7,58.9,60.0,61.2,62.3,63.5,64.6,65.8,66.9,68.0,69.2,70.3,71.5,72.6,73.8,74.9,76.0,77.2,78.3,79.5,80.6,81.8,82.9,84.0,85.2,86.3,87.5,88.6,89.8,91.0,92.3,93.6,94.9,96.3,97.6,98.9,100.2,101.5,102.8,104.1,105.4,106.7,108.0,109.3,110.6,111.9,113.2,114.5,115.9,117.2,118.5,119.8,120.9,121.9,123.0,124.1,125.1,126.2,127.3,128.3,129.4,130.5,131.5,132.6,133.7,134.7,135.8,136.8,137.9,139.0,140.0,141.1,142.2,143.2,144.3,145.4,146.4,147.5,148.6,149.6,150.7,151.7,152.8,153.9,154.9,156.0,157.0,158.1,159.1,160.2,161.2,162.3,163.3,164.4,165.5,166.5,167.6,168.6,169.7,170.7,171.8,172.8,173.9,174.9,176.0,177.1,178.1,179.2,180.2,181.2,182.2,183.1,184.0,185.0,185.9,186.8,187.8,188.7,189.6,190.6,191.5,192.4,193.3,194.3,195.2,196.1,197.1,198.0,198.9,199.9,200.8,201.7,202.7,203.6,204.5,205.5,206.4,207.3,208.3,209.2,210.1,211.0,212.0,213.1,214.3,215.5,216.6,217.8,219.0,220.1,221.3,222.5,223.6,224.8,225.9,227.1,228.3,229.4,230.6,231.8,232.9,234.1,235.3,236.4,237.6,238.8,239.9,241.1,242.2,243.4,244.5,245.7,246.8,248.0,249.1,250.3,251.4,252.5,253.7,254.8,256.0,257.1,258.2,259.4,260.5,261.7,262.8,263.9,265.1,266.2,267.4,268.5,269.7,270.8,271.9,273.1,274.2,275.3,276.4,277.5,278.6,279.7,280.8,281.9,283.0,284.1,285.2,286.3,287.4,288.5,289.6,290.7,291.8,292.9,294.0,295.1,296.2,297.3,298.4,299.5,300.6,301.7,302.8,303.9,305.3,306.6,307.9,309.3,310.6,311.9,313.3,314.6,315.9,317.3,318.6,320.0,321.3,322.6,324.0,325.3,326.6,328.0,329.3,330.6,332.0,333.3,334.4,335.1,335.8,336.6,337.3,338.0,338.8,339.5,340.3,341.0],"v":[0,10500,13500,13500,13500,12000,12000,18000,20000,20000,20000,18000,15000,18000,20000,20000,20000,21500,34000,34000,34000,37000,41000,43500,50500,54500,54500,56500,58000,58000,56000,56000,53000,53000,56000,56000,53500,56000,56000,56000,57000,59500,66000,65500,72000,68000,74500,78500,78500,84000,86500,85000,85000,85000,86500,88000,92500,92500,93500,94500,95000,99000,115000,115000,115500,115000,113500,113500,116500,118000,127000,135000,138500,142000,143000,146500,151500,153000,154500,162000,167000,178000,186000,186000,184500,186000,187500,189500,194000,194000,194000,195500,198500,197500,194000,195500,199000,200500,203500,205000,205000,207000,208500,213000,219500,218000,224000,226000,227500,230500,230500,235500,240000,243500,251500,256000,260500,262000,259000,260500,261000,268500,273500,278500,284500,284500,284000,284500,289500,297500,318500,336000,345500,398500,404000,408000,411500,411500,417500,419000,424500,428500,430000,433000,443000,445000,456000,468000,474500,477500,479500,487000,490500,492000,495000,493500,497500,495000,495000,495000,494000,497500,500000,502500,503000,503000,505500,510500,511000,512000,515500,515500,514000,519000,519000,523500,525000,525000,528000,534500,546000,546000,553500,563000,564500,563000,561500,570500,592000,592000,592000,592000,592000,592000,595000,596500,596500,599500,599500,599500,601500,603000,603000,604500,604500,607500,607500,606000,604500,604500,606000,606000,606000,604500,604500,604500,611000,611000,614000,614000,620500,622000,622000,624000,625000,626500,627000,627000,631500,631500,634500,636500,637500,636500,636000,637500,637500,641000,641000,639500,641000,641000,644000,642500,646500,649000,649000,646500,645500,649000,649000,653500,653500,655000,656500,656500,660500,658500,659000,656500,658500,658500,660000,661500,661500,663000,664000,661500,668000,683500,683500,683500,681500,699000,698500,696500,698000,697000,696500,696500,698000,703000,702500,709000,712000,712000,712000,718500,720000,721500,726500,726500,728000,728000,729500,729500,729500,729500,731000,732775],"h":[0,4500,4000,4000,4000,5500,5500,7000,7000,7000,7000,0,-4000,4000,4000,6500,8000,8500,7000,7000,6500,6500,6500,6500,1000,-4000,-9000,-12500,-11000,-6000,-4000,-4000,-7000,-14500,-13500,-12500,-9500,-10500,-11000,-10500,-7000,-4000,-4000,-5000,-9500,-11000,-13500,-12500,-12500,-8500,-15000,-22000,-8500,-8500,-13500,-17000,-17000,-16500,-12000,-13500,-20500,-21000,-19500,-18500,-24500,-23500,-21500,-21500,-38000,-44500,-40000,-37500,-30500,-27000,-25500,-24000,-9500,-8000,-4500,0,8000,16500,22500,25500,24500,29000,31000,31000,33000,35500,36500,36500,34000,34000,39000,44000,47000,47000,51500,59500,62000,65500,68500,74500,75500,76000,78500,84000,75500,74000,73000,70000,70000,73500,78500,80000,83500,83500,90000,89500,91000,93000,96000,96000,97500,101500,104000,102000,97500,94000,79500,77000,77500,66500,71500,77000,78500,94000,105500,105500,105000,105000,104000,94000,85000,84000,83000,82500,81500,81500,82000,87500,94500,95000,95000,94500,87000,88000,78500,75500,84000,87000,88000,88000,85500,81000,81000,80000,77500,62500,65000,68500,72000,75500,75500,75500,72500,63500,61000,59500,52000,47000,45000,51000,56000,56000,59500,80500,88500,81500,81500,85000,85500,85500,91000,93500,94500,93500,83000,81500,80000,77500,77000,77000,77000,75000,75000,77000,81500,82500,83000,81500,78500,73500,73500,78000,80000,80000,81500,81500,78000,73500,73500,75500,78000,82000,84500,88000,101500,107000,106500,104500,104500,106500,106000,105000,105000,107000,107000,107000,111000,113000,116500,116500,116500,115500,113000,111500,111500,104500,88500,88500,87500,83000,84000,84500,86000,84500,76000,73500,75000,77500,80500,81500,81000,77500,64000,63500,63000,36000,35500,33500,32500,46500,56500,56000,54000,47500,40500,39000,35500,32000,32000,31000,19500,13500,-3500,-7000,0,30000,35000,37500,38000,38000,38000,26000,20500,20500,21000,21740]};
+  var box = document.getElementById('eq'), svg = document.getElementById('eq-svg');
+  if (!box || !svg || !svg.createSVGPoint) return;
+  box.hidden = false;
+  var NS = 'http://www.w3.org/2000/svg', W, H, PW, PH;
+  var L = 8, R = 50, T = 14, B = 30;
+  var clipRect, cross, dotH, dotV;
+  var YMIN = -100000, YMAX = 800000, TMAX = D.t[D.t.length - 1], N = D.t.length;
+  var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var MSTART = [0,31,59,90,120,151,181,212,243,273,304,334];
+  function X(t) { return L + t / TMAX * PW; }
+  function Y(v) { return T + (YMAX - v) / (YMAX - YMIN) * PH; }
+  function el(n, a, parent) {
+    var e = document.createElementNS(NS, n);
+    for (var k in a) e.setAttribute(k, a[k]);
+    (parent || svg).appendChild(e); return e;
+  }
+  function money(v) { return (v < 0 ? '−$' : '+$') + Math.abs(Math.round(v)).toLocaleString('en-US'); }
+  function dateOf(t) {
+    var d = Math.round(t), m = 11;
+    while (m > 0 && MSTART[m] > d) m--;
+    return MONTHS[m] + ' ' + (d - MSTART[m] + 1);
+  }
+
+  function build() {
+  W = Math.max(280, Math.round(document.getElementById('eq-plot').clientWidth));
+  H = Math.round(Math.max(250, Math.min(440, W * 0.46)));
+  PW = W - L - R; PH = H - T - B;
+  while (svg.firstChild) svg.removeChild(svg.firstChild);
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+  var defs = el('defs', {});
+  var grad = el('linearGradient', { id: 'eq-fill', x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+  el('stop', { offset: '0', 'stop-color': '#2fc4a2', 'stop-opacity': '0.30' }, grad);
+  el('stop', { offset: '1', 'stop-color': '#2fc4a2', 'stop-opacity': '0.02' }, grad);
+  var clip = el('clipPath', { id: 'eq-clip' }, defs);
+  clipRect = el('rect', { x: 0, y: 0, width: W, height: H }, clip);
+
+  for (var gv = 0; gv <= 800000; gv += 200000) {
+    el('line', { x1: L, x2: L + PW, y1: Y(gv), y2: Y(gv), 'class': gv === 0 ? 'eq-zero' : 'eq-grid' });
+    var tx = el('text', { x: L + PW + 8, y: Y(gv) + 4, 'class': 'eq-axis' });
+    tx.textContent = gv === 0 ? '$0' : '$' + gv / 1000 + 'K';
+  }
+  for (var m = 0; m < 12; m++) {
+    if (W < 560 && m % 2) continue;
+    var mt = el('text', { x: X(MSTART[m]) + (m ? 0 : 2), y: H - 8, 'class': 'eq-axis', 'data-m': m });
+    mt.textContent = MONTHS[m];
+  }
+
+  var line = '', bh = '';
+  for (var i = 0; i < N; i++) {
+    var c = (i ? 'L' : 'M') + X(D.t[i]).toFixed(1) + ' ';
+    line += c + Y(D.v[i]).toFixed(1); bh += c + Y(D.h[i]).toFixed(1);
+  }
+  var g = el('g', { 'clip-path': 'url(#eq-clip)' });
+  el('path', { d: line + 'L' + X(TMAX) + ' ' + Y(0) + 'L' + X(0) + ' ' + Y(0) + 'Z', fill: 'url(#eq-fill)' }, g);
+  el('path', { d: bh, 'class': 'eq-bh' }, g);
+  el('path', { d: line, 'class': 'eq-line' }, g);
+
+  cross = el('line', { y1: T, y2: T + PH, 'class': 'eq-cross', visibility: 'hidden' });
+  dotH = el('circle', { r: 4.5, 'class': 'eq-dot bh', visibility: 'hidden' });
+  dotV = el('circle', { r: 5, 'class': 'eq-dot' });
+  }
+  build();
+
+  var lab = document.getElementById('eq-lab'), val = document.getElementById('eq-val');
+  var tip = document.getElementById('eq-tip'), plot = document.getElementById('eq-plot');
+  var cur = N - 1, raf = 0, playing = false;
+
+  function at(f) {            // fractional index -> interpolated point
+    var i = Math.min(N - 2, Math.floor(f)), k = f - i;
+    return { t: D.t[i] + (D.t[i + 1] - D.t[i]) * k, v: D.v[i] + (D.v[i + 1] - D.v[i]) * k, h: D.h[i] + (D.h[i + 1] - D.h[i]) * k };
+  }
+  function readout(p, exact) {
+    lab.textContent = 'Cumulative P&L · ' + dateOf(p.t) + ', 2026';
+    val.textContent = money(exact ? p.v : Math.round(p.v / 1000) * 1000);
+  }
+  function show(i, withTip) {
+    cur = i;
+    var p = { t: D.t[i], v: D.v[i], h: D.h[i] }, x = X(p.t), last = i === N - 1;
+    cross.setAttribute('x1', x); cross.setAttribute('x2', x);
+    cross.setAttribute('visibility', withTip ? 'visible' : 'hidden');
+    dotV.setAttribute('cx', x); dotV.setAttribute('cy', Y(p.v));
+    dotH.setAttribute('cx', x); dotH.setAttribute('cy', Y(p.h));
+    dotH.setAttribute('visibility', withTip ? 'visible' : 'hidden');
+    readout(p, true);
+    if (!withTip) { tip.className = 'eq-tip'; return; }
+    tip.innerHTML = '<b>' + dateOf(p.t) + ', 2026</b><div>Special Sauce <i>' + money(p.v) +
+      '</i></div><div class="bh">Buy and hold <i>' + money(p.h) + '</i></div>';
+    tip.className = 'eq-tip on';
+    var r = svg.getBoundingClientRect(), px = x / W * r.width, tw = tip.offsetWidth;
+    var left = px + 14; if (left + tw > r.width) left = px - 14 - tw;
+    tip.style.transform = 'translate(' + Math.max(0, left) + 'px,' + (T / H * r.height + 6) + 'px)';
+  }
+  function nearest(clientX) {
+    var r = svg.getBoundingClientRect();
+    var t = ((clientX - r.left) / r.width * W - L) / PW * TMAX, lo = 0, hi = N - 1;
+    while (hi - lo > 1) { var mid = (lo + hi) >> 1; if (D.t[mid] < t) lo = mid; else hi = mid; }
+    return (t - D.t[lo] < D.t[hi] - t) ? lo : hi;
+  }
+  function stop() {
+    if (!playing) return;
+    cancelAnimationFrame(raf); playing = false;
+    clipRect.setAttribute('width', W);
+  }
+  function play() {
+    stop(); playing = true;
+    tip.className = 'eq-tip'; cross.setAttribute('visibility', 'hidden'); dotH.setAttribute('visibility', 'hidden');
+    var t0 = null, DUR = 3800;
+    function frame(now) {
+      if (t0 === null) t0 = now;
+      var k = Math.min(1, (now - t0) / DUR), e = 1 - Math.pow(1 - k, 2.2);
+      var p = at(e * (N - 1)), x = X(p.t);
+      clipRect.setAttribute('width', x);
+      dotV.setAttribute('cx', x); dotV.setAttribute('cy', Y(p.v));
+      readout(p, false);
+      if (k < 1) raf = requestAnimationFrame(frame);
+      else { playing = false; clipRect.setAttribute('width', W); show(N - 1, false); }
+    }
+    raf = requestAnimationFrame(frame);
+  }
+
+  plot.addEventListener('pointermove', function (e) { stop(); show(nearest(e.clientX), true); });
+  plot.addEventListener('pointerdown', function (e) { stop(); show(nearest(e.clientX), true); });
+  plot.addEventListener('pointerleave', function () { if (!playing) show(N - 1, false); });
+  svg.addEventListener('keydown', function (e) {
+    var step = e.shiftKey ? 10 : 1, i = cur;
+    if (e.key === 'ArrowLeft') i = Math.max(0, cur - step);
+    else if (e.key === 'ArrowRight') i = Math.min(N - 1, cur + step);
+    else if (e.key === 'Home') i = 0;
+    else if (e.key === 'End') i = N - 1;
+    else if (e.key === 'Escape') { show(N - 1, false); return; }
+    else return;
+    e.preventDefault(); stop(); show(i, true);
+  });
+  svg.addEventListener('blur', function () { if (!playing) show(N - 1, false); });
+  document.getElementById('eq-replay').addEventListener('click', play);
+
+  window.addEventListener('resize', function () {   // redraw at the new width so text stays readable
+    if (Math.round(plot.clientWidth) === W) return;
+    stop(); build(); show(N - 1, false);
+  });
+
+  show(N - 1, false);
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!still && 'IntersectionObserver' in window) {
+    clipRect.setAttribute('width', 0);
+    var io = new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { io.disconnect(); play(); }
+    }, { threshold: 0.35 });
+    io.observe(plot);
+  }
+})();
+</script>
+</body>
+</html>
